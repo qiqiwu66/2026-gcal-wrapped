@@ -1,0 +1,4 @@
+raw/
+.DS_Store
+data/events.json
+self_emails.txt
